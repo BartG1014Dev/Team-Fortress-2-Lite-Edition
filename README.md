@@ -7,7 +7,7 @@
 - **hiba_tf2** -- who created the logo for the game
   
 ---
-**[Download the latest APK](https://github.com/BartG1014Dev/Team-Fortress-2-Lite-Edition-/releases/tag/V1.1.5)** (Android 10 or newer)
+**[Download the latest APK](https://github.com/BartG1014Dev/Team-Fortress-2-Lite-Edition/releases/tag/V1.1.5)** (Android 10 or newer)
 
 ---
 
